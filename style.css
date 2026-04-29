@@ -1,0 +1,104 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial;
+ }
+
+ body {
+   background: #fff;
+ }
+
+ /* 🔸 Header */
+ header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #fff;
+ }
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+ }
+ 
+ nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+ }
+
+ /* 🔸 Hero */
+ .hero {
+  text-align: center;
+  padding: 30px;
+ }
+
+ .btn {
+   background: #ff7f9c;
+   color: white;
+   padding: 10px 20px;
+   border: none;
+   border-radius: 20px;
+   margin-bottom: 20px;
+}
+ 
+.hero-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;  
+}
+
+.hero-images img {
+   width: 200px;
+   border-radius: 10px;
+ }
+
+ /* 🔸 Sections */
+ .section {
+     padding: 40px;
+     text-align: center;
+ }
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+ }
+
+ .card {
+    border: 2px dashed pink;
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+ }
+
+ .card img {
+     width: 100%;
+     border-radius: 10px;
+ }
+
+ /* 🔸 Footer */
+ footer {
+   background: #ff7f9c;
+   color: white;
+   padding: 30px;
+   display: flex;
+   justify-content: space-between;
+}
+
+.footer-right input {
+   padding: 10px;
+}
+
+.footer-right button {
+  padding: 10px;
+  background: white; 
+  border: none;
+ }
+
+ 
+
+ 
+ 
